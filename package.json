@@ -1,0 +1,7 @@
+{
+  "name": "qa-todo-app-1781647551",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A simple todo app",
+  "scripts": { "test": "node --test" }
+}
